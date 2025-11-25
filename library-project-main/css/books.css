@@ -1,0 +1,151 @@
+@import url(fonts.css);
+
+/* фон блоку книг */
+.books-bg {
+    background-image: url('../img/ФонКонтент.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: white;
+}
+
+/* контейнер для секції книг */
+.books {
+    background: none;
+    color: #000;
+    padding: 60px 0;
+}
+
+/* заголовок секції книг */
+.books__title {
+    font-size: 36px;
+    font-family: var(--font-unbounded);
+    margin-bottom: 10px;
+    text-align: left;
+    padding-left: 70px;
+    font-weight: 400;
+}
+
+/* слайдер книг: контейнер для кнопок і списку */
+.books__slider {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 50px;
+    align-items: center;
+}
+
+/* список книг у слайдері */
+.books__list__slider {
+    display: flex;
+    gap: 35px;
+    justify-content: flex-start;
+    overflow-x: hidden;
+    transition: transform 0.5s ease;
+    flex-wrap: nowrap;
+}
+
+/* кнопки навігації слайдера */
+.slider-btn {
+    background: #98B0A9;
+    color: white;
+    border: none;
+    padding: 20px 15px;
+    font-size: 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+/* контейнер списку книг для всіх книг */
+.books__list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    overflow: hidden;
+}
+
+/* картка книги */
+.book-card {
+    width: 200px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+    font-family: "Montserrat", sans-serif;
+    flex-shrink: 0;
+}
+
+/* ефект при наведенні на картку книги */
+.book-card:hover {
+    transform: translateY(-20px);
+}
+
+/* зображення книги всередині картки */
+.book-card__image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* внутрішній контейнер для книги */
+.fin {
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+/* ефект тіні при наведенні на блок книги */
+.fin:hover {
+    box-shadow: 0 20px 20px rgba(81, 69, 35, 0.3);
+}
+
+/* кнопка додати в кошик */
+.book-card__button {
+    background: #A68111;
+    color: white;
+    font-weight: 400;
+    border: none;
+    width: 100%;
+    padding: 8px 0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-family: var(--font-tektur);
+    text-decoration: none;
+    text-align: center;
+}
+
+/* назва книги */
+.book-card__title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #222;
+    font-family: var(--font-tektur);
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+/* автор книги */
+.book-card__author {
+    font-size: 16px;
+    color: #B4AA99;
+    text-align: left;
+    font-family: var(--font-tektur);
+}
+
+/* ціна книги */
+.book-card__price {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 10px;
+    text-align: left;
+    font-family: var(--font-tektur);
+}

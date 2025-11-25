@@ -1,0 +1,98 @@
+@import url(fonts.css);
+
+/* хедер загальний */
+.header {
+    background: transparent;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+}
+
+/* контейнер всередині хедера */
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* логотип хедера */
+.header__logo {
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    font-family: var(--font-big-shoulders);
+    color: #98B0A9;
+}
+
+/* список навігації */
+.nav__list {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    border: 1px solid #A68111;
+    border-radius: 12px;
+    padding: 5px 100px;
+}
+
+/* елементи списку навігації */
+.nav__item {
+    position: relative;
+}
+
+/* посилання навігації */
+.nav__link {
+    color: #A68111;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: var(--font-ubuntu);
+    transition: color 0.3s ease;
+}
+
+/* ефект наведення на посилання навігації */
+.nav__link:hover {
+    color: #BF9826;
+}
+
+/* випадаюче меню */
+.dropdown__menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    padding: 10px 0;
+    list-style: none;
+    border-radius: 2px;
+    border: 2px solid #a68111;
+    min-width: 232px;
+}
+
+/* показ меню при наведенні на dropdown */
+.nav__item--dropdown:hover .dropdown__menu {
+    display: block;
+}
+
+/* посилання в меню dropdown */
+.dropdown__menu li a {
+    display: block;
+    padding: 5px 20px;
+    color: #A68111;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ефект наведення на посилання dropdown */
+.dropdown__menu li a:hover {
+    color: black;
+}
+
+/* телефон в хедері */
+.header__phone {
+    font-size: 16px;
+    color: #A68111;
+    font-family: var(--font-tektur);
+}
